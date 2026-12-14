@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# Compile every design file in dependency order, then run each unit testbench.
+# Usage:  ./run_ghdl.sh            (run all testbenches)
+#         ./run_ghdl.sh tb_scan_scheduler   (run one; add --wave to dump a waveform)
+set -e
+cd "$(dirname "$0")"
+STD="--std=08"
+WORK="build"
+mkdir -p "$WORK"
+
+# ---- design files, in compile order (append new steps here) ----
+SRC="src/tick_gen.vhd
+src/elevator_pkg.vhd
+src/request_reg.vhd
+src/scan_scheduler.vhd
+src/door_ctrl.vhd"
+
+# ---- testbenches (append new steps here) ----
+TBS="tb_tick_gen tb_elevator_pkg tb_request_reg tb_scan_scheduler tb_door_ctrl"
+
+for f in $SRC; do ghdl -a $STD --workdir=$WORK "$f"; done
+for t in $TBS; do ghdl -a $STD --workdir=$WORK "tb/$t.vhd"; done
+
+if [ -n "$1" ] && [ "$1" != "--wave" ]; then TBS="$1"; fi
+for t in $TBS; do
+  ghdl -e $STD --workdir=$WORK "$t"
+  if [ "$2" = "--wave" ] || [ "$1" = "--wave" ]; then
+    ghdl -r $STD --workdir=$WORK "$t" --wave="$WORK/$t.ghw"
+  else
+    ghdl -r $STD --workdir=$WORK "$t"
+  fi
+done
+echo "ALL DONE"

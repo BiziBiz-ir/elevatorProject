@@ -18,6 +18,9 @@ package elevator_pkg is
   subtype  floor_t     is integer range 1 to 4;
   subtype  floor_vec_t is std_logic_vector(1 to 4);   -- index = floor number
 
+  -- ---------- time values in seconds (timers, ETA, display) ----------
+  subtype secs_t is integer range 0 to 9999;
+
   -- ---------- direction ----------
   type dir_t is (DIR_IDLE, DIR_UP, DIR_DOWN);
 
