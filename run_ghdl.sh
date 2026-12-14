@@ -14,10 +14,12 @@ src/elevator_pkg.vhd
 src/request_reg.vhd
 src/scan_scheduler.vhd
 src/door_ctrl.vhd
-src/fire_mode_reg.vhd"
+src/fire_mode_reg.vhd
+src/motion_ctrl.vhd
+src/stop_counter.vhd"
 
 # ---- testbenches (append new steps here) ----
-TBS="tb_tick_gen tb_elevator_pkg tb_request_reg tb_scan_scheduler tb_door_ctrl tb_fire_mode_reg"
+TBS="tb_tick_gen tb_elevator_pkg tb_request_reg tb_scan_scheduler tb_door_ctrl tb_fire_mode_reg tb_motion_ctrl tb_stop_counter"
 
 for f in $SRC; do ghdl -a $STD --workdir=$WORK "$f"; done
 for t in $TBS; do ghdl -a $STD --workdir=$WORK "tb/$t.vhd"; done
