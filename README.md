@@ -3,6 +3,8 @@
 VHDL-2008 design and simulation of a four-floor elevator control and
 monitoring system (GHDL, no hardware).
 
+Repository: https://github.com/BiziBiz-ir/elevatorProject
+
 ## Requirements
 
 - GHDL 5.0.1 or newer (`--std=08`)
