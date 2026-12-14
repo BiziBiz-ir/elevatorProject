@@ -1,0 +1,5 @@
+build/
+*.ghw
+*.cf
+*.o
+*.vcd
