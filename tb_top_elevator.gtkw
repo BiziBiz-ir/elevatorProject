@@ -1,0 +1,58 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Mon Dec 14 18:36:42 2026
+[*]
+[dumpfile] "build/tb_top_elevator.ghw"
+[savefile] "tb_top_elevator.gtkw"
+[timestart] 0
+[size] 941 1006
+[pos] -144 -144
+*0.000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 323
+[signals_width] 134
+[sst_expanded] 1
+[sst_vpaned_height] 296
+@24
+top.tb_top_elevator.clk
+top.tb_top_elevator.rst
+@22
+#{top.tb_top_elevator.cab_req[3:0]} top.tb_top_elevator.cab_req[3] top.tb_top_elevator.cab_req[2] top.tb_top_elevator.cab_req[1] top.tb_top_elevator.cab_req[0]
+@28
+#{top.tb_top_elevator.hall_up[2:0]} top.tb_top_elevator.hall_up[2] top.tb_top_elevator.hall_up[1] top.tb_top_elevator.hall_up[0]
+#{top.tb_top_elevator.hall_dn[2:0]} top.tb_top_elevator.hall_dn[2] top.tb_top_elevator.hall_dn[1] top.tb_top_elevator.hall_dn[0]
+#{top.tb_top_elevator.sel_view[1:0]} top.tb_top_elevator.sel_view[1] top.tb_top_elevator.sel_view[0]
+@24
+top.tb_top_elevator.emergency
+top.tb_top_elevator.fire_in
+top.tb_top_elevator.clear_fire
+top.tb_top_elevator.obstruction
+top.tb_top_elevator.motor_up
+top.tb_top_elevator.motor_dn
+top.tb_top_elevator.door_open
+top.tb_top_elevator.door_closed
+top.tb_top_elevator.led_up
+top.tb_top_elevator.led_dn
+top.tb_top_elevator.led_fire
+top.tb_top_elevator.led_emergency
+top.tb_top_elevator.floor_o
+top.tb_top_elevator.dest_o
+top.tb_top_elevator.eta_o
+top.tb_top_elevator.valid_eta
+top.tb_top_elevator.req_cnt_o
+top.tb_top_elevator.stops_o
+top.tb_top_elevator.open_left_o
+top.tb_top_elevator.dut.tick_1s
+top.tb_top_elevator.dut.fire_mode
+@22
+#{top.tb_top_elevator.dut.cab_q[1:4]} top.tb_top_elevator.dut.cab_q[1] top.tb_top_elevator.dut.cab_q[2] top.tb_top_elevator.dut.cab_q[3] top.tb_top_elevator.dut.cab_q[4]
+#{top.tb_top_elevator.dut.up_q[1:4]} top.tb_top_elevator.dut.up_q[1] top.tb_top_elevator.dut.up_q[2] top.tb_top_elevator.dut.up_q[3] top.tb_top_elevator.dut.up_q[4]
+#{top.tb_top_elevator.dut.dn_q[1:4]} top.tb_top_elevator.dut.dn_q[1] top.tb_top_elevator.dut.dn_q[2] top.tb_top_elevator.dut.dn_q[3] top.tb_top_elevator.dut.dn_q[4]
+@24
+top.tb_top_elevator.dut.s_valid
+top.tb_top_elevator.dut.s_target
+top.tb_top_elevator.dut.s_stop
+top.tb_top_elevator.dut.u_mot.st
+top.tb_top_elevator.dut.u_door.st
+top.tb_top_elevator.dut.u_mot.move_cnt
+[pattern_trace] 1
+[pattern_trace] 0
